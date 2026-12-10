@@ -1,8 +1,4 @@
-## S44 – CD Pipeline Real en AKS
 
-### Pipeline CD completo
-```yaml
-# .github/workflows/cd.yml
 name: CD Pipeline
 
 on:
@@ -99,4 +95,3 @@ jobs:
   #        echo "  Réplicas: ${{ vars.REPLICA_COUNT }}"
   #        echo "========================================="
   #        echo "Deploy completado exitosamente en producción"
-```
